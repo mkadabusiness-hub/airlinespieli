@@ -1,4 +1,4 @@
-// Alpenhub – Oberfläche: Routen, Umlaufplan, Routen-Finder
+// Airlinespieli – Oberfläche: Routen, Umlaufplan, Routen-Finder
 // Teil von Spiellogik/Oberfläche, klassisches Skript (gemeinsamer globaler Bereich, Reihenfolge siehe index.html).
 'use strict';
 

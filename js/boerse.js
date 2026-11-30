@@ -1,4 +1,4 @@
-// Alpenhub – Phase 4a: Börse in die Tiefe
+// Airlinespieli – Phase 4a: Börse in die Tiefe
 // Fundamentaldaten der KI-Airlines, Quartalsberichte, Gewinnwarnungen, Analysten, Ticker, Branchenindex,
 // Handel (Markt, Limit, Stop-Loss, Leerverkauf, Markttiefe), Meldeschwellen und Verwaltungsratssitz,
 // Kerosin- und Währungsabsicherung, echte Kurse (Start oder Folgen).

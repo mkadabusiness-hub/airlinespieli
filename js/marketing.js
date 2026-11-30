@@ -1,4 +1,4 @@
-// Alpenhub – Ratenkauf, Wartung, Fracht, Marketing, Sponsoring, Bordservice, Zusatzverkäufe, Geschäftsmodell
+// Airlinespieli – Ratenkauf, Wartung, Fracht, Marketing, Sponsoring, Bordservice, Zusatzverkäufe, Geschäftsmodell
 // Teil von Spiellogik/Oberfläche, klassisches Skript (gemeinsamer globaler Bereich, Reihenfolge siehe index.html).
 'use strict';
 

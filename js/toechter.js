@@ -1,4 +1,4 @@
-// Alpenhub – Phase 8: Weitere Töchter
+// Airlinespieli – Phase 8: Weitere Töchter
 // Technik (MRO): Hangar-Kapazität, Zertifikate je Flugzeugfamilie, Fremdaufträge anderer Airlines.
 // Leasingfirma: Flugzeuge bei Airbus/Boeing bestellen (Lieferzeit, Bestellbuch), an KI-Airlines vermieten, Risiko: Mieter gibt vorzeitig zurück.
 // Bodenabfertigung & Catering: an eigenen Basen, auch für fremde Airlines, Streik- und Qualitätsrisiko, Umsteigezeit −5 Min.

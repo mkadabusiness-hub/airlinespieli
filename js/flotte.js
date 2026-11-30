@@ -1,4 +1,4 @@
-// Alpenhub – Flotte und Spielstart: Sitze, Umläufe, Flugplan einer Route, neues Spiel, upgrade() alter Spielstände
+// Airlinespieli – Flotte und Spielstart: Sitze, Umläufe, Flugplan einer Route, neues Spiel, upgrade() alter Spielstände
 // Teil von Spiellogik/Oberfläche, klassisches Skript (gemeinsamer globaler Bereich, Reihenfolge siehe index.html).
 'use strict';
 
@@ -105,7 +105,7 @@
     Object.assign(s.settings, { tax: 'on', rules: 'on', diff: 'entspannt', req: 'normal', reqLine: 'normal', reqAuto: false, hostile: 'on' });
     s.seat = { code: 'ZRH', move: null, q: 0, lq: 0, paid: 0, hist: [] };
     if (opt && opt.holding) { // Konzern mit leerer Holding: keine Flugzeuge, die Airline ist eine leere Hülle
-      s.fleet = []; s.holdingStart = true; konzInit(s); s.konzern.name = (name || 'Alpenhub') + ' Holding';
+      s.fleet = []; s.holdingStart = true; konzInit(s); s.konzern.name = (name || 'Airlinespieli') + ' Holding';
       s.log = [{ w: 1, t: 'info', m: `${s.konzern.name} ist gegründet: 150 Mio. Startkapital, noch keine Flugzeuge. Baue den Konzern auf (Konzern → Flughäfen, Hotels, Weitere Töchter) oder starte die Airline unter Flotte.` }];
     }
     return s;

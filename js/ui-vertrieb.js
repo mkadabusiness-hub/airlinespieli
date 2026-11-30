@@ -1,4 +1,4 @@
-// Alpenhub – Oberfläche Phase 5a: Vertrieb (Kanäle der Airline) und Reiseportal (OTA, Hotels)
+// Airlinespieli – Oberfläche Phase 5a: Vertrieb (Kanäle der Airline) und Reiseportal (OTA, Hotels)
 // Teil von Spiellogik/Oberfläche, klassisches Skript (gemeinsamer globaler Bereich, Reihenfolge siehe index.html).
 'use strict';
 

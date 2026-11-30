@@ -1,4 +1,4 @@
-// Alpenhub – Netz: Umlaufplanung pro Flugzeug, Slots nach Tageszeit, Kapazität der Flughäfen
+// Airlinespieli – Netz: Umlaufplanung pro Flugzeug, Slots nach Tageszeit, Kapazität der Flughäfen
 // Teil von Spiellogik/Oberfläche, klassisches Skript (gemeinsamer globaler Bereich, Reihenfolge siehe index.html).
 'use strict';
 

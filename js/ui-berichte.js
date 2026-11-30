@@ -1,4 +1,4 @@
-// Alpenhub – Oberfläche Nachtrag 6: Finanzberichte (Erfolgsrechnung, Bilanz, Geldfluss) wie Coffee Inc 2
+// Airlinespieli – Oberfläche Nachtrag 6: Finanzberichte (Erfolgsrechnung, Bilanz, Geldfluss) wie Coffee Inc 2
 'use strict';
 
   const finUi = (() => { let v = {}; try { v = JSON.parse(localStorage.getItem('ah-fin') || '{}'); } catch (e) { v = {}; } return Object.assign({ rep: 'is', per: 'w', unit: 'konzern', chart: null }, v, { chart: null }); })();

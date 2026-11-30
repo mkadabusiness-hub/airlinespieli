@@ -1,4 +1,4 @@
-// Alpenhub – Nachfrage-Trichter, Gründe mit Zahl, Wochen-Rückblick, Nachfrage-Ampel
+// Airlinespieli – Nachfrage-Trichter, Gründe mit Zahl, Wochen-Rückblick, Nachfrage-Ampel
 // Teil von Spiellogik/Oberfläche, klassisches Skript (gemeinsamer globaler Bereich, Reihenfolge siehe index.html).
 // Rechnet nichts an der Simulation um: liest rt.last (aus simulateWeek) und spielt einzelne Hebel «weg», um ihre Wirkung zu zeigen.
 'use strict';

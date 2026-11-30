@@ -1,4 +1,4 @@
-// Alpenhub – Phase 5b: Hotelkette in die Tiefe
+// Airlinespieli – Phase 5b: Hotelkette in die Tiefe
 // Segmente (Luxus, Business, Mittelklasse, Budget, Pilger in Mekka/Medina, Flughafen-Hotel, Ferienresort),
 // Kennzahlen Auslastung, ADR, RevPAR, Restaurant/Bankett. Bauen, kaufen, pachten, Management-Vertrag, Franchise.
 // Renovieren, Bewertung, Personalqualität, Saison- und Eventpreise. Synergien: eigener Hub, eigenes Portal, Meilen.
@@ -200,7 +200,7 @@
     return out;
   }
   function htName(s, seg, city) {
-    const H = htInit(s), b = H.brand[seg] || ((s.name || 'Alpenhub').split(' ')[0] + ' ' + { lux: 'Palace', biz: 'Business', mid: 'Inn', bud: 'Easy', pilger: 'Haram View', apt: 'Airport Hotel', resort: 'Resort' }[seg]);
+    const H = htInit(s), b = H.brand[seg] || ((s.name || 'Airlinespieli').split(' ')[0] + ' ' + { lux: 'Palace', biz: 'Business', mid: 'Inn', bud: 'Easy', pilger: 'Haram View', apt: 'Airport Hotel', resort: 'Resort' }[seg]);
     return `${b} ${htCity(city)}`;
   }
   function htAdd(s, o) {

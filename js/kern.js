@@ -1,4 +1,4 @@
-// Alpenhub – Kern: Grunddaten, Personal-Grundwerte, Börsen-Grundlagen, Distanz, Grundnachfrage, Hilfen (fmt, money)
+// Airlinespieli – Kern: Grunddaten, Personal-Grundwerte, Börsen-Grundlagen, Distanz, Grundnachfrage, Hilfen (fmt, money)
 // Teil von Spiellogik/Oberfläche, klassisches Skript (gemeinsamer globaler Bereich, Reihenfolge siehe index.html).
 'use strict';
 const root = typeof window !== 'undefined' ? window : globalThis;

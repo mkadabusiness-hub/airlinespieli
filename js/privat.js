@@ -1,4 +1,4 @@
-// Alpenhub – Nachtrag 4 D und E: Marwen als Person (Privatvermögen) und Konzern-Führung (C-Level)
+// Airlinespieli – Nachtrag 4 D und E: Marwen als Person (Privatvermögen) und Konzern-Führung (C-Level)
 // Teil von Spiellogik/Oberfläche, klassisches Skript (gemeinsamer globaler Bereich, Reihenfolge siehe index.html).
 // D: s.priv = { cash, sal, payout, optF, divs, salTot, dep: { stockId: Aktien }, hist }. Firmengeld (s.cash) ist nicht Privatgeld.
 //    Marwens Anteil an der Holding = (vor Börsengang 100 %, danach Aktien ohne Publikum) × optF (Verwässerung durch Aktienoptionen).

@@ -1,4 +1,4 @@
-// Alpenhub – Oberfläche: Zustand, Speichern, Grundgerüst, Bausteine
+// Airlinespieli – Oberfläche: Zustand, Speichern, Grundgerüst, Bausteine
 // Teil von Spiellogik/Oberfläche, klassisches Skript (gemeinsamer globaler Bereich, Reihenfolge siehe index.html).
 'use strict';
 

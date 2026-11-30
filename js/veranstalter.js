@@ -1,4 +1,4 @@
-// Alpenhub – Phase 5b: Reiseveranstalter in die Tiefe, Kundensegmente, Anfragen, Störungen
+// Airlinespieli – Phase 5b: Reiseveranstalter in die Tiefe, Kundensegmente, Anfragen, Störungen
 // Katalog pro Saison (Sommer KW 14–39, Winter KW 40–13), 13 Wochen vor Saisonstart gedruckt (Preise fix).
 // Produkte: Flug (eigene Strecke oder Charterkette) + Hotel (festes Kontingent) + Transfer. Last-Minute,
 // Pauschalreise-Absicherung. Anfragen (Gruppen, Firmenverträge) und Störungen als Karten mit Entscheidung.

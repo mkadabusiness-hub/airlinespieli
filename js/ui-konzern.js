@@ -1,4 +1,4 @@
-// Alpenhub – Oberfläche: Konzern-Cockpit und Fenster einer Tochter (Phase 3a)
+// Airlinespieli – Oberfläche: Konzern-Cockpit und Fenster einer Tochter (Phase 3a)
 // Teil von Spiellogik/Oberfläche, klassisches Skript (gemeinsamer globaler Bereich, Reihenfolge siehe index.html).
 'use strict';
 

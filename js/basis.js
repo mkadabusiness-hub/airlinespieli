@@ -1,4 +1,4 @@
-// Alpenhub – Basen und Flughäfen: Länderregeln, Ausbau, Neubau, Allianzen
+// Airlinespieli – Basen und Flughäfen: Länderregeln, Ausbau, Neubau, Allianzen
 // Teil von Spiellogik/Oberfläche, klassisches Skript (gemeinsamer globaler Bereich, Reihenfolge siehe index.html).
 'use strict';
 

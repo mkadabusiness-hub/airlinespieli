@@ -1,4 +1,4 @@
-// Alpenhub – Oberfläche Nachtrag 4 D und E: Privatvermögen und Konzern-Führung (C-Level)
+// Airlinespieli – Oberfläche Nachtrag 4 D und E: Privatvermögen und Konzern-Führung (C-Level)
 'use strict';
 
   const optSeg = (who, cur) => `<span class="seg" title="Aktienoptionen: mehr Wirkung und weniger Fehler, kosten dich aber jedes Quartal Anteile an der Holding">${G.OPT.map((o, i) => `<button data-a="cxopt" data-w="${who}" data-v="${i}" aria-pressed="${(cur || 0) === i}">${o.n}</button>`).join('')}</span>`;

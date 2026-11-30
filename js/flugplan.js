@@ -1,4 +1,4 @@
-// Alpenhub – Phase 2b: Flugplan nach Strecken (Wunschflüge mit Wochentagen, automatische Zuteilung) und Massnahmen pro Route
+// Airlinespieli – Phase 2b: Flugplan nach Strecken (Wunschflüge mit Wochentagen, automatische Zuteilung) und Massnahmen pro Route
 // Wunschflüge: r.fl = [{ dep (Ortszeit a), days [0..6, 0 = Mo], size 'auto'|'S'|'M'|'L', ac null|id (fest) }].
 // Ohne r.fl gilt der alte Plan (Frequenz + Abflugwellen). Mit r.fl baut placeFl daraus r.plan (gleiche Form wie bisher).
 // Massnahmen: r.mx = [{ k, lv, tgt, from, until }], r.mxHab (Kunden warten auf Aktionen), r.mxReact (Konkurrenz reagiert bis Woche).
@@ -393,7 +393,7 @@
   // Flugnummern: Kürzel der Airline + Nummer. Automatisch: Strecke × 10 + 100, Hinflug ungerade, Rückflug gerade
   function airCode(s) {
     if (s.code) return s.code;
-    const w = String(s.name || 'Alpenhub').toUpperCase().replace(/[^A-Z ]/g, '').split(' ').filter(Boolean);
+    const w = String(s.name || 'Airlinespieli').toUpperCase().replace(/[^A-Z ]/g, '').split(' ').filter(Boolean);
     return (w.length > 1 ? w[0][0] + w[1][0] : (w[0] || 'AH').slice(0, 2)).padEnd(2, 'X');
   }
   function flNo(s, r, l, f) {

@@ -1,4 +1,4 @@
-// Alpenhub – Nachfrage: Saisons (Hajj, Ramadan, Ski), Klassen, Tarife, Zeitzonen, Nachtflugverbote, Konkurrenz und ihre Flugpläne, Reisezeiten
+// Airlinespieli – Nachfrage: Saisons (Hajj, Ramadan, Ski), Klassen, Tarife, Zeitzonen, Nachtflugverbote, Konkurrenz und ihre Flugpläne, Reisezeiten
 // Teil von Spiellogik/Oberfläche, klassisches Skript (gemeinsamer globaler Bereich, Reihenfolge siehe index.html).
 'use strict';
 

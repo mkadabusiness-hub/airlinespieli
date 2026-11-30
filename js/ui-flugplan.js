@@ -1,4 +1,4 @@
-// Alpenhub – Oberfläche Phase 2b: Routen → Flugplan (Wochenraster pro Strecke) und Massnahmen-Fenster
+// Airlinespieli – Oberfläche Phase 2b: Routen → Flugplan (Wochenraster pro Strecke) und Massnahmen-Fenster
 // Nachträge: Auswahl, Kopieren/Einfügen/Rückgängig (auch per Tastatur), Alt-Ziehen = Kopie, Menü «…», Zahlen auf den Balken,
 // Einfärbung der besten Abflugzeiten, Warnungen im Streckenkopf, Sommer/Winter, Zusatzflüge, Flugnummern.
 'use strict';

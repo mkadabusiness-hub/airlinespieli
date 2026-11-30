@@ -1,4 +1,4 @@
-// Alpenhub – Phase 5a: eigenes Reiseportal (OTA) als Konzern-Tochter, Hotels
+// Airlinespieli – Phase 5a: eigenes Reiseportal (OTA) als Konzern-Tochter, Hotels
 // Besucher aus Suchmaschinen/Metasuche (Budget, Klickpreis) und Bekanntheit, Konversion nach Bewertungen,
 // Servicegebühr und Ranking. Verkauft eigene UND fremde Flüge: fremde bringen Provision, eigene bevorzugen
 // hilft der Airline, schadet Konversion und Bewertungen. Hotels: Agentur, Händler oder Kontingente,

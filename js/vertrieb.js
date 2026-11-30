@@ -1,4 +1,4 @@
-// Alpenhub – Phase 5a: Vertriebskanäle der Airline
+// Airlinespieli – Phase 5a: Vertriebskanäle der Airline
 // Direkt (Website/App), fremde Reiseportale (OTA), GDS und Reisebüros, Firmenkunden, eigenes Reiseportal.
 // Jeder Kanal hat Kosten (Anteil am Umsatz) und erreicht andere Kunden. Standard-Mix = genau 4 % wie bisher,
 // ohne Eingriff ändert sich keine Zahl. Zustand: s.vt = { app, gds, ota, corp }.

@@ -1,4 +1,4 @@
-// Alpenhub – Oberfläche Phase 4a: Börse, Depot & Aufträge, Absicherung, Aktien-Fenster
+// Airlinespieli – Oberfläche Phase 4a: Börse, Depot & Aufträge, Absicherung, Aktien-Fenster
 // Teil von Spiellogik/Oberfläche, klassisches Skript (gemeinsamer globaler Bereich, Reihenfolge siehe index.html).
 'use strict';
 

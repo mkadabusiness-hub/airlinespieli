@@ -1,4 +1,4 @@
-// Alpenhub – Konzern (Phase 3b): weitere Airline-Marken, Kannibalisierung, Minderheitsanteile, Beteiligungen, Joint Ventures
+// Airlinespieli – Konzern (Phase 3b): weitere Airline-Marken, Kannibalisierung, Minderheitsanteile, Beteiligungen, Joint Ventures
 // Teil von Spiellogik/Oberfläche, klassisches Skript (gemeinsamer globaler Bereich, Reihenfolge siehe index.html).
 // Grundsatz: Ohne zweite Marke, Beteiligung oder Joint Venture ändert diese Datei keine Zahl.
 'use strict';

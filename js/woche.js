@@ -1,4 +1,4 @@
-// Alpenhub – Eine Woche simulieren (simulateWeek)
+// Airlinespieli – Eine Woche simulieren (simulateWeek)
 // Teil von Spiellogik/Oberfläche, klassisches Skript (gemeinsamer globaler Bereich, Reihenfolge siehe index.html).
 'use strict';
 

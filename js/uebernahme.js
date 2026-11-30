@@ -1,4 +1,4 @@
-// Alpenhub – Phase 4b: Übernahme börsenkotierter Airlines
+// Airlinespieli – Phase 4b: Übernahme börsenkotierter Airlines
 // Pflichtangebot ab 33⅓ % (Schweizer Regel: Mindestpreis), Annahmefrist, Gegenbieter und weisser Ritter,
 // Ankeraktionäre und Staaten, Wettbewerbsbehörde mit Auflagen, Kontrolle ab 50 % mit Strategie und Dividende.
 // Lädt nach boerse.js. Zustand in s.bx: bid (laufendes Angebot), ctrl (kontrollierte Gruppen), tendered, owner, maxPaid, lastBid.

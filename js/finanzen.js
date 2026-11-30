@@ -1,4 +1,4 @@
-// Alpenhub – Kredit, Börsengang, Krisen, Zufall, Flugzeug-Registrierung
+// Airlinespieli – Kredit, Börsengang, Krisen, Zufall, Flugzeug-Registrierung
 // Teil von Spiellogik/Oberfläche, klassisches Skript (gemeinsamer globaler Bereich, Reihenfolge siehe index.html).
 'use strict';
 

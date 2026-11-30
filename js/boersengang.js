@@ -1,4 +1,4 @@
-// Alpenhub – Phase 4b: eigener Börsengang und Leben als börsenkotierter Konzern
+// Airlinespieli – Phase 4b: eigener Börsengang und Leben als börsenkotierter Konzern
 // Bookbuilding mit Preisspanne und Zeichnungsquote, erster Handelstag, eigene Quartalsberichte,
 // aktivistische Investoren (Nachtrag 4 F: keine Generalversammlung/Abstimmungen mehr),
 // Töchter an die Börse, Schalter «Konzern-Modus mit echtem Kapitalbedarf».

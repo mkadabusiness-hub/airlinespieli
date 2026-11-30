@@ -1,4 +1,4 @@
-// Alpenhub – Konzern (Phase 3a): Holding, Töchter, Chefs, Verrechnung, Synergien, Verkauf
+// Airlinespieli – Konzern (Phase 3a): Holding, Töchter, Chefs, Verrechnung, Synergien, Verkauf
 // Teil von Spiellogik/Oberfläche, klassisches Skript (gemeinsamer globaler Bereich, Reihenfolge siehe index.html).
 // Grundsatz: Ohne Eingriff des Spielers (kein Chef, Marktpreis, nichts verkauft) ändert der Konzern keine Zahl.
 // Die Töchter teilen die bestehenden Erlöse und Kosten nur neu auf; Verrechnungen heben sich im Konzern auf.
@@ -38,12 +38,12 @@
   const kzRng = s => rngFrom(s.week * 104729 + 17 + Math.round(Math.abs(s.cash) / 1e7));
   function konzInit(s) {
     const K = s.konzern = s.konzern || {};
-    K.name = K.name || (s.name || 'Alpenhub') + ' Holding';
+    K.name = K.name || (s.name || 'Airlinespieli') + ' Holding';
     K.subs = K.subs || {};
-    const first = String(s.name || 'Alpenhub').split(' ')[0];
+    const first = String(s.name || 'Airlinespieli').split(' ')[0];
     for (const k of SUB_KEYS) {
       const t = K.subs[k] = K.subs[k] || {};
-      if (!t.name) t.name = k === 'airline' ? (s.name || 'Alpenhub') : first + ' ' + SUBS[k].suf;
+      if (!t.name) t.name = k === 'airline' ? (s.name || 'Airlinespieli') : first + ' ' + SUBS[k].suf;
       if (!t.strat) t.strat = 'halten';
       if (!t.price) t.price = 'markt';
       if (t.q == null) t.q = 1;

@@ -1,4 +1,4 @@
-// Alpenhub – Aktionen des Spielers (Objekt A_, im Spiel G.act)
+// Airlinespieli – Aktionen des Spielers (Objekt A_, im Spiel G.act)
 // Teil von Spiellogik/Oberfläche, klassisches Skript (gemeinsamer globaler Bereich, Reihenfolge siehe index.html).
 'use strict';
 

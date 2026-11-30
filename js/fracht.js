@@ -1,4 +1,4 @@
-// Alpenhub – Phase 6: Cargo in die Tiefe
+// Airlinespieli – Phase 6: Cargo in die Tiefe
 // Frachtarten (Standard, Express, Pharma, E-Commerce, Gefahrgut, Tiere, Übergross) mit Preis, Bedingung und Risiko.
 // Jede Richtung einzeln (Asien→Europa voll, zurück halb leer), Q4-Spitze, Spotmarkt-Index, Verträge mit Spediteuren
 // (feste Tonnen zum Garantiepreis, Strafe bei Nichterfüllung), Frachtterminal und Cargo-Hub, Ereignisse als Karten.

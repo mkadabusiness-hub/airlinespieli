@@ -1,4 +1,4 @@
-// Alpenhub – Nachtrag 6: Finanzberichte (Erfolgsrechnung, Bilanz, Geldfluss) pro Woche, zusammengefasst zu Quartal und Jahr
+// Airlinespieli – Nachtrag 6: Finanzberichte (Erfolgsrechnung, Bilanz, Geldfluss) pro Woche, zusammengefasst zu Quartal und Jahr
 // Teil von Spiellogik/Oberfläche, klassisches Skript (gemeinsamer globaler Bereich, Reihenfolge siehe index.html).
 // Grundlage ist die bestehende Wochenabrechnung (s.last): nichts wird doppelt gerechnet.
 // Zustand: s.fin = { w: [Wochenabschlüsse], q: [ältere Quartale], cur: { inv, fin, op } Geldflüsse seit dem letzten Abschluss, end }.

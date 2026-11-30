@@ -1,4 +1,4 @@
-// Alpenhub – Reisemöglichkeiten, Marktanalyse, Planer-Hilfen, Szenarien, Ziele, Routen-Kapazität
+// Airlinespieli – Reisemöglichkeiten, Marktanalyse, Planer-Hilfen, Szenarien, Ziele, Routen-Kapazität
 // Teil von Spiellogik/Oberfläche, klassisches Skript (gemeinsamer globaler Bereich, Reihenfolge siehe index.html).
 'use strict';
 

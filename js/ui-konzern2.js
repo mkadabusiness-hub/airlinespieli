@@ -1,4 +1,4 @@
-// Alpenhub – Oberfläche Phase 5/8: Konzern → Flughäfen, Hotels, Weitere Töchter, Sitz & Regeln
+// Airlinespieli – Oberfläche Phase 5/8: Konzern → Flughäfen, Hotels, Weitere Töchter, Sitz & Regeln
 'use strict';
 
   let aoQ = '', aoSel = null, htSel = null, htB = { seg: 'mid', city: null, size: 150 }, lsgType = 'A320neo', lsgN = 1;

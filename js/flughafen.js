@@ -1,4 +1,4 @@
-// Alpenhub – Phase 5a: Flughafen-Betreiber in die Tiefe
+// Airlinespieli – Phase 5a: Flughafen-Betreiber in die Tiefe
 // Eigene Flughäfen (gebaut) und gekaufte Konzessionen/Beteiligungen an bestehenden Flughäfen.
 // Einnahmen: Lande- und Passagiergebühren, Shopping, Gastronomie, Parkhaus, Mieten. Gebühren selbst festlegen
 // (hohe Gebühren bringen Geld, vertreiben aber KI-Airlines). Anreizprogramm und Marketing-Zuschüsse locken Airlines an.

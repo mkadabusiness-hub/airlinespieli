@@ -1,4 +1,4 @@
-// Alpenhub – Oberfläche: Finanzen, Drehkreuz, Premium-Luxus, Marketing
+// Airlinespieli – Oberfläche: Finanzen, Drehkreuz, Premium-Luxus, Marketing
 // Teil von Spiellogik/Oberfläche, klassisches Skript (gemeinsamer globaler Bereich, Reihenfolge siehe index.html).
 'use strict';
 

@@ -1,4 +1,4 @@
-// Alpenhub – Konzernsitz, Steuern, Regeln, Schwierigkeit, Auto-Manager, Anfragen-Manager, feindliche Übernahmen
+// Airlinespieli – Konzernsitz, Steuern, Regeln, Schwierigkeit, Auto-Manager, Anfragen-Manager, feindliche Übernahmen
 // Offene Punkte aus den Entscheidungen von Marwen (21.11.2026).
 // Zustand: s.seat = { code, move, q (Gewinn des Quartals), lq (Leasing-Gewinn), paid, hist }, s.settings.{tax, rules, diff, req, reqLine, reqAuto}
 // Feindliche Übernahme: Karten kind 'hb'. Alles in den Einstellungen abschalt- oder dosierbar.

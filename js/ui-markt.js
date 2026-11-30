@@ -1,4 +1,4 @@
-// Alpenhub – Oberfläche: Personal, Börse, Länderfonds, Flughäfen, Markt
+// Airlinespieli – Oberfläche: Personal, Börse, Länderfonds, Flughäfen, Markt
 // Teil von Spiellogik/Oberfläche, klassisches Skript (gemeinsamer globaler Bereich, Reihenfolge siehe index.html).
 'use strict';
 

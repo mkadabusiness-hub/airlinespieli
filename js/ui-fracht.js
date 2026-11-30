@@ -1,4 +1,4 @@
-// Alpenhub – Oberfläche Phase 6: Routen → Fracht (Richtungen, Frachtarten, Terminal, Verträge, Ereignisse)
+// Airlinespieli – Oberfläche Phase 6: Routen → Fracht (Richtungen, Frachtarten, Terminal, Verträge, Ereignisse)
 'use strict';
 
   const cgT = x => fmt(Math.round(x || 0)) + ' t';

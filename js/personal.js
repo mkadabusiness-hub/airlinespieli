@@ -1,4 +1,4 @@
-// Alpenhub – Personal, Faktoren-Übersicht, Gebühren, Export als window.Game
+// Airlinespieli – Personal, Faktoren-Übersicht, Gebühren, Export als window.Game
 // Teil von Spiellogik/Oberfläche, klassisches Skript (gemeinsamer globaler Bereich, Reihenfolge siehe index.html).
 'use strict';
 

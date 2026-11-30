@@ -1,4 +1,4 @@
-// Alpenhub – Premium-Luxus-Projekte
+// Airlinespieli – Premium-Luxus-Projekte
 // Teil von Spiellogik/Oberfläche, klassisches Skript (gemeinsamer globaler Bereich, Reihenfolge siehe index.html).
 'use strict';
 

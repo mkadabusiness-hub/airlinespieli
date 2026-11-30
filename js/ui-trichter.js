@@ -1,4 +1,4 @@
-// Alpenhub – Oberfläche: Nachfrage-Trichter, Wochen-Rückblick, Nachfrage-Ampel
+// Airlinespieli – Oberfläche: Nachfrage-Trichter, Wochen-Rückblick, Nachfrage-Ampel
 // Teil von Spiellogik/Oberfläche, klassisches Skript (gemeinsamer globaler Bereich, Reihenfolge siehe index.html).
 'use strict';
 
